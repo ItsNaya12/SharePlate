@@ -1,0 +1,629 @@
+
+/* =========================================
+   SHAREPLATE - COMPLETE RESPONSIVE STYLES
+========================================= */
+
+:root {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  color: #17251c;
+  background: #f4f8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  overflow-x: hidden;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: #f4f8f5;
+  color: #17251c;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  min-height: 82px;
+  padding: 15px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #ffffff;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: 800;
+  color: #174d32;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #42a66b;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #344b3c;
+  font-size: 16px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #26965a;
+}
+
+.login-btn {
+  background: #218c53;
+  color: #ffffff;
+  padding: 12px 27px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+}
+
+.login-btn:hover {
+  background: #176d3e;
+}
+
+/* HERO SECTION */
+
+.hero {
+  width: 100%;
+  min-height: 570px;
+  padding: 65px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 55px;
+  background: linear-gradient(120deg, #f0f8f2, #e4f3e8);
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+  max-width: 620px;
+}
+
+.tagline {
+  display: inline-block;
+  color: #218c53;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  color: #183b29;
+  font-size: clamp(36px, 4.5vw, 58px);
+  line-height: 1.15;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  display: block;
+  color: #26965a;
+}
+
+.hero-content > p {
+  color: #53675a;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+  max-width: 570px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 38px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.primary-btn {
+  background: #218c53;
+  color: #ffffff;
+}
+
+.primary-btn:hover {
+  background: #176d3e;
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  background: #ffffff;
+  color: #218c53;
+  border: 1px solid #218c53;
+}
+
+.secondary-btn:hover {
+  background: #e8f5ec;
+}
+
+.impact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+}
+
+.impact div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.impact strong {
+  font-size: 20px;
+  color: #218c53;
+}
+
+.impact small {
+  color: #607267;
+  font-size: 14px;
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 0;
+  max-width: 520px;
+  position: relative;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.image-note {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  right: 18px;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  color: #244b34;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.image-note span {
+  color: #e34d61;
+  margin-right: 8px;
+}
+
+/* DASHBOARD HERO */
+
+.hero:has(.hero-content h1:not(:empty)) {
+  min-height: 300px;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  padding: 35px 8%;
+  background: #ffffff;
+}
+
+.stat-card {
+  padding: 25px;
+  border-radius: 14px;
+  background: #f0f8f2;
+  border: 1px solid #dcebe0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.stat-card span {
+  display: block;
+  color: #607267;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.stat-card h2 {
+  font-size: 32px;
+  color: #218c53;
+}
+
+/* DASHBOARD SECTIONS */
+
+.app > section:not(.stats-grid) {
+  padding: 35px 8% !important;
+}
+
+.app > section:not(.stats-grid) h2 {
+  font-size: 26px;
+  color: #183b29;
+  margin-bottom: 12px;
+}
+
+.app > section:not(.stats-grid) > p {
+  color: #607267;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* DONATION AND REQUEST CARDS */
+
+.app > section:not(.stats-grid) > div[style*="display: grid"] > div {
+  min-width: 0;
+  padding: 22px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #dcebe0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  overflow-wrap: anywhere;
+}
+
+.app > section:not(.stats-grid) > div[style*="display: grid"] h3 {
+  color: #218c53;
+  font-size: 20px;
+  margin-bottom: 13px;
+}
+
+.app > section:not(.stats-grid) > div[style*="display: grid"] p {
+  color: #526357;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+/* REQUEST BUTTONS */
+
+.request-btn {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 12px 18px;
+  margin-top: 12px;
+  background: #218c53;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.request-btn:hover:not(:disabled) {
+  background: #176d3e;
+}
+
+.request-message {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #edf8ef;
+  color: #218c53;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* INPUTS */
+
+input,
+select,
+textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbdccf;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #17251c;
+  outline: none;
+  margin-top: 10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #218c53;
+  box-shadow: 0 0 0 3px rgba(33, 140, 83, 0.12);
+}
+
+/* AUTH FORMS */
+
+.auth-container,
+.auth-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background: linear-gradient(120deg, #eff8f1, #e1f1e5);
+}
+
+.auth-card,
+.auth-form {
+  width: 100%;
+  max-width: 440px;
+  padding: 35px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.09);
+}
+
+.auth-card h1,
+.auth-card h2,
+.auth-form h1,
+.auth-form h2 {
+  color: #183b29;
+  margin-bottom: 20px;
+}
+
+.auth-card button,
+.auth-form button {
+  margin-top: 15px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .hero {
+    padding: 55px 5%;
+    gap: 30px;
+  }
+
+  .hero-image img {
+    height: 320px;
+  }
+
+  .stats-grid {
+    padding: 30px 5%;
+  }
+
+  .app > section:not(.stats-grid) {
+    padding: 30px 5% !important;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .navbar {
+    min-height: auto;
+    padding: 16px 5%;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 8px;
+    border-top: 1px solid #edf1ed;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .login-btn {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 45px 6%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 35px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .tagline {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+    line-height: 1.2;
+  }
+
+  .hero-content > p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .hero-buttons {
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    padding: 13px 17px;
+    font-size: 14px;
+  }
+
+  .impact {
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .impact strong {
+    font-size: 17px;
+  }
+
+  .impact small {
+    font-size: 12px;
+  }
+
+  .hero-image {
+    max-width: 100%;
+  }
+
+  .hero-image img {
+    height: 250px;
+    border-radius: 14px;
+  }
+
+  .image-note {
+    font-size: 13px;
+    padding: 12px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 25px 5%;
+  }
+
+  .stat-card {
+    padding: 18px;
+  }
+
+  .stat-card span {
+    font-size: 13px;
+  }
+
+  .stat-card h2 {
+    font-size: 27px;
+  }
+
+  .app > section:not(.stats-grid) {
+    padding: 25px 5% !important;
+  }
+
+  .app > section:not(.stats-grid) h2 {
+    font-size: 22px;
+  }
+
+  .app > section:not(.stats-grid) > div[style*="display: grid"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 15px !important;
+  }
+
+  .app > section:not(.stats-grid) > div[style*="display: grid"] > div {
+    padding: 18px;
+  }
+
+  .request-btn {
+    min-height: 44px;
+  }
+
+  .auth-card,
+  .auth-form {
+    padding: 25px 20px;
+  }
+}
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 380px) {
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .impact {
+    gap: 10px;
+  }
+}
